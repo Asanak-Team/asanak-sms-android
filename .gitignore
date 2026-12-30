@@ -1,0 +1,21 @@
+*.iml
+.gradle/
+.gradle-local/
+local.properties
+.idea/
+build/
+app/build/
+output/
+captures/
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+
+# Signing secrets - NEVER commit SalimJKS or passwords
+SalimJKS
+SalimJKS.jks
+SalimJKS.keystore
+*.jks
+*.keystore
+keystore.properties
